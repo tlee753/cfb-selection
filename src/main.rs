@@ -64,8 +64,8 @@ struct Team {
 
 const CFP_CSV: &str = include_str!("../data/1-cfp.csv");
 const AP_CSV: &str = include_str!("../data/2-ap.csv");
-const GAMES_CSV: &str = include_str!("../data/3-games.csv");
-const ELO_CSV: &str = include_str!("../data/4-elo.csv");
+const GAMES_CSV: &str = include_str!("../data/0-games.csv");
+const ELO_CSV: &str = include_str!("../data/3-elo.csv");
 
 fn read_csv(data: &str) -> Vec<csv::StringRecord> {
     csv::ReaderBuilder::new()
@@ -77,7 +77,7 @@ fn read_csv(data: &str) -> Vec<csv::StringRecord> {
 }
 
 fn load_schedules() -> HashMap<String, Vec<Game>> {
-    // 3-games.csv: team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score
+    // 0-games.csv: team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score
     let mut schedules: HashMap<String, Vec<Game>> = HashMap::new();
     for rec in read_csv(GAMES_CSV) {
         let field = |i: usize| rec.get(i).unwrap_or("").trim();
@@ -124,7 +124,7 @@ fn load_teams(csv: &str, schedules: &HashMap<String, Vec<Game>>) -> Vec<Team> {
     teams
 }
 
-/// 4-elo.csv: rank,slug,name,record,elo for every FBS team -> slug -> (elo rank, rating)
+/// 3-elo.csv: rank,slug,name,record,elo for every FBS team -> slug -> (elo rank, rating)
 fn load_elo() -> HashMap<String, (u8, u32)> {
     read_csv(ELO_CSV)
         .iter()

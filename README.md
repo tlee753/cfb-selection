@@ -22,7 +22,7 @@ https://www.sports-reference.com/cfb/years/2026-polls.html
 ```
 
 ### Data Parsing
-- generates 1, 2, 3, 4 (Elo) from cfp.csv, ap.csv and schedule.csv (one row per game for the whole season)
+- generates 0 (games), 1 (CFP), 2 (AP), 3 (Elo) from cfp.csv, ap.csv and schedule.csv (one row per game for the whole season)
 ```bash
 cargo run --bin build_games
 ```

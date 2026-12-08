@@ -12,10 +12,10 @@
 //!                            ...,neutral_site,...,completed,home_points,away_points,...)
 //!
 //! Produces, in the same folder:
-//!   1-cfp.csv, 2-ap.csv     rank,slug,name,record
-//!   3-games.csv             team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score,value
+//!   0-games.csv             team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score,value
 //!                           (value: Elo points the game was worth, + for a win, - for a loss)
-//!   4-elo.csv               rank,slug,name,record,elo  (every FBS team, best first)
+//!   1-cfp.csv, 2-ap.csv     rank,slug,name,record
+//!   3-elo.csv               rank,slug,name,record,elo  (every FBS team, best first)
 //!
 //! Slugs are generated from the school name ("Texas A&M" -> "texas-am").
 //! Every team in either poll or the Elo top 25 gets its games pulled from schedule.csv, so
@@ -428,7 +428,7 @@ fn run() -> Result<(), String> {
             record: format!("{}-{}", e.wins, e.losses),
         })
         .collect();
-    write_elo(&dir.join("4-elo.csv"), &elo_poll, &elo)?;
+    write_elo(&dir.join("3-elo.csv"), &elo_poll, &elo)?;
 
     // Teams whose schedules the app shows: both polls plus the Elo top 25, de-duplicated
     let mut teams: Vec<&Team> = Vec::new();
@@ -453,7 +453,7 @@ fn run() -> Result<(), String> {
             .unwrap_or_default()
     };
 
-    let games_path = dir.join("3-games.csv");
+    let games_path = dir.join("0-games.csv");
     let mut writer = csv::Writer::from_path(&games_path)
         .map_err(|e| format!("{}: {e}", games_path.display()))?;
     writer
