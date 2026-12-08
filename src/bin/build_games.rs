@@ -4,19 +4,21 @@
 //!   cargo run --bin build_games -- some/dir
 //!
 //! Needs, in the data folder:
-//!   cfp.csv, ap.csv         the raw poll tables (Wk,Date,Rk,School,Prev,Chng,1st,Conf,This Week)
+//!   cfp.csv, ap.csv         the raw Sports Reference poll tables (Wk,Date,Rk,School,Prev,Chng,1st,Conf,This Week)
 //!                           where School looks like "Miami (FL) (10-1)"
-//!   <team>.csv              one Sports Reference schedule CSV per team, named after the
-//!                           team's slug ("ohio-state.csv") or its name ("usc.csv")
+//!   schedule.csv            every game of the season, one row per game, from
+//!                           https://cfbtxt.com/data/
+//!                           (game_id,season,week,season_type,date,...,home_team,...,away_team,
+//!                            ...,neutral_site,...,completed,home_points,away_points,...)
 //!
 //! Produces, in the same folder:
 //!   1-cfp.csv, 2-ap.csv     rank,slug,name,record
 //!   3-games.csv             team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score
 //!
 //! Slugs are generated from the school name ("Texas A&M" -> "texas-am").
-//! Every team in either poll is looked up for a schedule, so a team in both is read once.
+//! Every team in either poll gets its games pulled from schedule.csv, so a team in both is
+//! written once. Opponent ranks are the opponent's current CFP rank, else its AP rank.
 
-use std::collections::HashMap;
 use std::env;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
@@ -28,19 +30,10 @@ struct Team {
     record: String,
 }
 
-/// Sports Reference slug -> the slug we generate from the poll name.
-/// Used to find schedule files ("brigham-young.csv" for BYU) and to match opponents
-/// listed as "Brigham Young" in schedules back to the poll team "BYU".
-/// Add a line here whenever a poll name and Sports Reference disagree.
-const ALIASES: &[(&str, &str)] = &[
-    ("brigham-young", "byu"),
-    ("southern-california", "usc"),
-    ("mississippi", "ole-miss"),
-    ("louisiana-state", "lsu"),
-    ("southern-methodist", "smu"),
-    ("texas-christian", "tcu"),
-    ("pittsburgh", "pitt"),
-];
+/// Schedule slug -> the slug we generate from the poll name.
+/// Used to match "Miami" in schedule.csv back to the poll team "Miami (FL)".
+/// Add a line here whenever a poll name and the schedule disagree.
+const ALIASES: &[(&str, &str)] = &[("miami", "miami-fl")];
 
 /// "Texas A&M" -> "texas-am", "Miami (FL)" -> "miami-fl", "Ohio State" -> "ohio-state"
 fn slugify(name: &str) -> String {
@@ -58,18 +51,6 @@ fn slugify(name: &str) -> String {
     out.trim_end_matches('-').to_string()
 }
 
-/// "(5) Michigan" -> (Some(5), "Michigan")
-fn split_rank(raw: &str) -> (Option<u8>, String) {
-    let raw = raw.trim();
-    if let Some(rest) = raw.strip_prefix('(')
-        && let Some((num, name)) = rest.split_once(')')
-        && let Ok(rank) = num.trim().parse::<u8>()
-    {
-        return (Some(rank), name.trim().to_string());
-    }
-    (None, raw.to_string())
-}
-
 /// "Miami (FL) (10-1)" -> ("Miami (FL)", "10-1"). "Miami (FL)" alone -> ("Miami (FL)", "").
 fn split_record(raw: &str) -> (String, String) {
     let raw = raw.trim();
@@ -84,13 +65,75 @@ fn split_record(raw: &str) -> (String, String) {
     (raw.to_string(), String::new())
 }
 
-fn read_records(path: &Path) -> Result<Vec<csv::StringRecord>, String> {
+struct Game {
+    date: String,
+    home: String,
+    away: String,
+    neutral: bool,
+    completed: bool,
+    home_pts: String,
+    away_pts: String,
+}
+
+/// "2026-09-05" -> "Sep 5 2026". Anything else is passed through unchanged.
+fn format_date(iso: &str) -> String {
+    const MONTHS: [&str; 12] = [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+    ];
+    let mut parts = iso.splitn(3, '-').map(|p| p.parse::<usize>().ok());
+    match (parts.next().flatten(), parts.next().flatten(), parts.next().flatten()) {
+        (Some(y), Some(m @ 1..=12), Some(d)) => format!("{} {d} {y}", MONTHS[m - 1]),
+        _ => iso.to_string(),
+    }
+}
+
+/// Reads schedule.csv by column name, sorted by kickoff time.
+fn read_schedule(path: &Path) -> Result<Vec<Game>, String> {
     let mut reader = csv::ReaderBuilder::new()
         .has_headers(true)
         .flexible(true)
         .from_path(path)
         .map_err(|e| format!("{}: {e}", path.display()))?;
-    Ok(reader.records().filter_map(Result::ok).collect())
+
+    let headers = reader
+        .headers()
+        .map_err(|e| format!("{}: {e}", path.display()))?
+        .clone();
+    let col = |name: &str| -> Result<usize, String> {
+        headers
+            .iter()
+            .position(|h| h.trim().eq_ignore_ascii_case(name))
+            .ok_or_else(|| format!("{}: no \"{name}\" column", path.display()))
+    };
+    let date = col("date")?;
+    let kickoff = col("start_time_utc")?;
+    let home = col("home_team")?;
+    let away = col("away_team")?;
+    let neutral = col("neutral_site")?;
+    let completed = col("completed")?;
+    let home_pts = col("home_points")?;
+    let away_pts = col("away_points")?;
+
+    let mut rows: Vec<(String, Game)> = Vec::new();
+    for rec in reader.records().filter_map(Result::ok) {
+        let field = |i: usize| rec.get(i).unwrap_or("").trim().to_string();
+        let flag = |i: usize| field(i).eq_ignore_ascii_case("true");
+        let game = Game {
+            date: format_date(&field(date)),
+            home: field(home),
+            away: field(away),
+            neutral: flag(neutral),
+            completed: flag(completed),
+            home_pts: field(home_pts),
+            away_pts: field(away_pts),
+        };
+        if game.home.is_empty() || game.away.is_empty() {
+            continue;
+        }
+        rows.push((field(kickoff), game));
+    }
+    rows.sort_by(|a, b| a.0.cmp(&b.0));
+    Ok(rows.into_iter().map(|(_, g)| g).collect())
 }
 
 /// Reads a raw poll table, using the "Rk" and "School" columns.
@@ -179,18 +222,26 @@ fn run() -> Result<(), String> {
         ));
     }
 
-    // Opponent names in the schedules ("USC", "Ole Miss", "BYU") -> the slugs the app uses.
-    let by_name: HashMap<String, String> = teams
-        .iter()
-        .map(|t| (slugify(&t.name), t.slug.clone()))
-        .collect();
-    let resolve = |opponent: &str| {
-        let key = slugify(opponent);
-        if let Some((_, ours)) = ALIASES.iter().find(|(sr, _)| *sr == key) {
-            return ours.to_string();
-        }
-        by_name.get(&key).cloned().unwrap_or(key)
+    // Schedule names ("Miami", "Ole Miss", "BYU") -> the slugs the app uses.
+    let resolve = |name: &str| {
+        let key = slugify(name);
+        ALIASES
+            .iter()
+            .find(|(theirs, _)| *theirs == key)
+            .map(|(_, ours)| ours.to_string())
+            .unwrap_or(key)
     };
+
+    // Opponent rank: current CFP rank, falling back to AP.
+    let rank_of = |slug: &str| {
+        cfp.iter()
+            .chain(ap.iter())
+            .find(|t| t.slug == slug)
+            .map(|t| t.rank.to_string())
+            .unwrap_or_default()
+    };
+
+    let games = read_schedule(&dir.join("schedule.csv"))?;
 
     let games_path = dir.join("3-games.csv");
     let mut writer = csv::Writer::from_path(&games_path)
@@ -213,61 +264,52 @@ fn run() -> Result<(), String> {
     let mut total = 0;
 
     for team in &teams {
-        let aliases = ALIASES
-            .iter()
-            .filter(|(_, ours)| *ours == team.slug)
-            .map(|(sr, _)| sr.to_string());
-        let path = [team.slug.clone(), slugify(&team.name)]
-            .into_iter()
-            .chain(aliases)
-            .map(|stem| dir.join(format!("{stem}.csv")))
-            .find(|p| p.exists());
-
-        let Some(path) = path else {
-            missing.push(format!("{}.csv  ({})", team.slug, team.name));
-            continue;
-        };
-
-        // Sports Reference schedule columns:
-        // 1 date, 5 site ("@" / "N" / ""), 6 opponent, 8 W/L, 9 pts, 10 opp pts
         let mut count = 0;
-        for rec in read_records(&path)? {
-            if rec.len() < 11 || rec.get(0) == Some("Rk") {
+        for g in &games {
+            // Each game is listed once; view it from whichever side is this team.
+            let (opp, site, pts, opp_pts) = if resolve(&g.home) == team.slug {
+                (&g.away, if g.neutral { "N" } else { "" }, &g.home_pts, &g.away_pts)
+            } else if resolve(&g.away) == team.slug {
+                (&g.home, if g.neutral { "N" } else { "@" }, &g.away_pts, &g.home_pts)
+            } else {
                 continue;
-            }
-            let field = |i: usize| rec.get(i).unwrap_or("").trim();
-            let (opp_rank, opp_name) = split_rank(field(6));
-            if opp_name.is_empty() {
-                continue;
-            }
+            };
 
+            let (result, pts, opp_pts) = match (pts.parse::<u32>(), opp_pts.parse::<u32>()) {
+                (Ok(a), Ok(b)) if g.completed => {
+                    (if a > b { "W" } else { "L" }, pts.as_str(), opp_pts.as_str())
+                }
+                _ => ("", "", ""),
+            };
+
+            let opp_slug = resolve(opp);
             writer
                 .write_record([
                     team.slug.as_str(),
-                    field(1),
-                    field(5),
-                    &resolve(&opp_name),
-                    &opp_name,
-                    &opp_rank.map(|r| r.to_string()).unwrap_or_default(),
-                    field(8),
-                    field(9),
-                    field(10),
+                    &g.date,
+                    site,
+                    &opp_slug,
+                    opp,
+                    &rank_of(&opp_slug),
+                    result,
+                    pts,
+                    opp_pts,
                 ])
                 .map_err(|e| e.to_string())?;
             count += 1;
         }
 
         if count == 0 {
-            eprintln!("warning: {} had no game rows", path.display());
+            missing.push(format!("{} ({})", team.name, team.slug));
         }
-        println!("{:<24} {count:>2} games  <- {}", team.name, path.display());
+        println!("{:<24} {count:>2} games", team.name);
         total += count;
     }
     writer.flush().map_err(|e| e.to_string())?;
 
     println!("\nWrote {total} games to {}", games_path.display());
     if !missing.is_empty() {
-        println!("\nNo schedule file found for {} team(s):", missing.len());
+        println!("\nNo games in schedule.csv for {} team(s):", missing.len());
         for m in &missing {
             println!("  {m}");
         }

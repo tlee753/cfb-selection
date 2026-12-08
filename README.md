@@ -7,14 +7,15 @@
 ![Demo](examples/demo.png)
 
 ### Data Source
-- All data is from [Sports Reference](https://www.sports-reference.com/cfb)
+- Schedule (`schedule.csv`) is from [cfbtxt](https://cfbtxt.com/data/)
+- Polls (`cfp.csv`, `ap.csv`) are from [Sports Reference](https://www.sports-reference.com/cfb)
 ```
+https://cfbtxt.com/data/
 https://www.sports-reference.com/cfb/years/2026-polls.html
-https://www.sports-reference.com/cfb/schools/indiana/2026-schedule.html
 ```
 
 ### Data Parsing
-- generates 1, 2, 3 from other csvs
+- generates 1, 2, 3 from cfp.csv, ap.csv and schedule.csv (one row per game for the whole season)
 ```bash
 cargo run --bin build_games
 ```
