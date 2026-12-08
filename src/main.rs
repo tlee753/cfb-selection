@@ -12,9 +12,17 @@ use std::collections::HashMap;
 
 // ───────────────────────── Colors ─────────────────────────
 
-const GREEN: Color = Color::from_rgb(0.18, 0.63, 0.26);
-const RED: Color = Color::from_rgb(0.85, 0.21, 0.20);
-const BLUE: Color = Color::from_rgb(0.18, 0.51, 0.97);
+// Results are shaded by how much the game was worth in Elo (home/away, opponent strength
+// and margin all included): pale for a routine win or forgivable loss, deep for a big win
+// or a bad loss. VALUE_SCALE Elo points and beyond get the deepest shade.
+const WIN_LIGHT: Color = Color::from_rgb(0.62, 0.86, 0.62);
+const WIN_DEEP: Color = Color::from_rgb(0.02, 0.30, 0.08);
+const LOSS_LIGHT: Color = Color::from_rgb(0.95, 0.62, 0.60);
+const LOSS_DEEP: Color = Color::from_rgb(0.42, 0.02, 0.03);
+const VALUE_SCALE: f32 = 150.0;
+// Upcoming game against a ranked team.
+const UPCOMING: Color = Color::from_rgb(0.06, 0.18, 0.34);
+const UPCOMING_BORDER: Color = Color::from_rgb(0.18, 0.51, 0.97);
 
 // Right-hand gutter reserved in the sidebar so the scrollbar never covers the buttons.
 const SCROLL_GUTTER: f32 = 20.0;
@@ -38,6 +46,8 @@ struct Game {
     outcome: Outcome,
     score: String,
     opp_score: String,
+    /// Elo points the game was worth: + for a win, - for a loss. None if not played.
+    value: Option<f32>,
 }
 
 #[derive(Debug, Clone)]
@@ -55,6 +65,7 @@ struct Team {
 const CFP_CSV: &str = include_str!("../data/1-cfp.csv");
 const AP_CSV: &str = include_str!("../data/2-ap.csv");
 const GAMES_CSV: &str = include_str!("../data/3-games.csv");
+const ELO_CSV: &str = include_str!("../data/4-elo.csv");
 
 fn read_csv(data: &str) -> Vec<csv::StringRecord> {
     csv::ReaderBuilder::new()
@@ -83,6 +94,7 @@ fn load_schedules() -> HashMap<String, Vec<Game>> {
             },
             score: field(7).to_string(),
             opp_score: field(8).to_string(),
+            value: field(9).parse().ok(),
         };
         schedules
             .entry(field(0).to_string())
@@ -112,17 +124,37 @@ fn load_teams(csv: &str, schedules: &HashMap<String, Vec<Game>>) -> Vec<Team> {
     teams
 }
 
+/// 4-elo.csv: rank,slug,name,record,elo for every FBS team -> slug -> (elo rank, rating)
+fn load_elo() -> HashMap<String, (u8, u32)> {
+    read_csv(ELO_CSV)
+        .iter()
+        .filter_map(|rec| {
+            Some((
+                rec.get(1)?.to_string(),
+                (rec.get(0)?.trim().parse().ok()?, rec.get(4)?.trim().parse().ok()?),
+            ))
+        })
+        .collect()
+}
+
 // ───────────────────────── App ─────────────────────────
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 enum Poll {
     Cfp,
     Ap,
+    Elo,
+}
+
+impl Poll {
+    const ALL: [Poll; 3] = [Poll::Cfp, Poll::Ap, Poll::Elo];
 }
 
 struct App {
     ap: Vec<Team>,
     cfp: Vec<Team>,
+    elo: Vec<Team>,
+    ratings: HashMap<String, (u8, u32)>,
     poll: Poll,
     selected: usize,
 }
@@ -133,6 +165,8 @@ impl Default for App {
         Self {
             ap: load_teams(AP_CSV, &schedules),
             cfp: load_teams(CFP_CSV, &schedules),
+            elo: load_teams(ELO_CSV, &schedules).into_iter().take(25).collect(),
+            ratings: load_elo(),
             poll: Poll::Cfp,
             selected: 0, // #1 team
         }
@@ -143,6 +177,7 @@ impl Default for App {
 enum Message {
     Select(usize),
     SetPoll(Poll),
+    CyclePoll(i32), // left/right arrow: move to the previous/next poll
     Step(i32), // up/down arrow: move the selection by this many rows
 }
 
@@ -172,7 +207,16 @@ impl App {
         match self.poll {
             Poll::Ap => &self.ap,
             Poll::Cfp => &self.cfp,
+            Poll::Elo => &self.elo,
         }
+    }
+
+    /// The team's Elo rating as text, or blank if it has none.
+    fn rating(&self, slug: &str) -> String {
+        self.ratings
+            .get(slug)
+            .map(|(_, elo)| elo.to_string())
+            .unwrap_or_default()
     }
 
     fn update(&mut self, message: Message) -> Task<Message> {
@@ -188,6 +232,11 @@ impl App {
                 self.poll = poll;
                 self.selected = 0;
                 scroll_to_row(0, self.teams().len())
+            }
+            Message::CyclePoll(delta) => {
+                let i = Poll::ALL.iter().position(|p| *p == self.poll).unwrap_or(0) as i32;
+                let next = (i + delta).clamp(0, Poll::ALL.len() as i32 - 1) as usize;
+                self.update(Message::SetPoll(Poll::ALL[next]))
             }
             Message::Step(delta) => {
                 let len = self.teams().len();
@@ -212,11 +261,11 @@ impl App {
                 .into();
         };
 
-        // opponent slug -> outcome of the selected team's (latest) game vs them
-        let vs: HashMap<&str, Outcome> = selected
+        // opponent slug -> the selected team's (latest) game vs them
+        let vs: HashMap<&str, &Game> = selected
             .schedule
             .iter()
-            .map(|g| (g.opp_slug.as_str(), g.outcome))
+            .map(|g| (g.opp_slug.as_str(), g))
             .collect();
 
         // ── Left: top 25 ──
@@ -232,17 +281,21 @@ impl App {
             let tint = if is_selected {
                 None
             } else {
-                vs.get(team.slug.as_str()).map(|o| match o {
-                    Outcome::Won => GREEN,
-                    Outcome::Lost => RED,
-                    Outcome::Upcoming => BLUE,
-                })
+                vs.get(team.slug.as_str())
+                    .map(|g| result_color(g).unwrap_or(UPCOMING))
             };
 
             let label = row![
                 text(team.rank.to_string()).width(28),
                 text(&team.name).width(Length::Fill),
                 text(&team.record),
+                text(self.rating(&team.slug))
+                    .width(40)
+                    .align_x(iced::alignment::Horizontal::Right)
+                    .color(Color {
+                        a: 0.6,
+                        ..tint.map_or(Color::WHITE, text_on)
+                    }),
             ]
             .spacing(6);
 
@@ -268,7 +321,11 @@ impl App {
             .style(move |_theme, status| team_button_style(None, active, status))
         };
         // Same horizontal padding as the list so the toggle lines up with the team buttons.
-        let toggle = row![poll_button("CFP", Poll::Cfp), poll_button("AP", Poll::Ap)]
+        let toggle = row![
+            poll_button("CFP", Poll::Cfp),
+            poll_button("AP", Poll::Ap),
+            poll_button("ELO", Poll::Elo),
+        ]
             .spacing(4)
             .padding(Padding {
                 top: 8.0,
@@ -286,13 +343,17 @@ impl App {
                 ))
                 .height(Length::Fill)
         ])
-        .width(320)
+        .width(360)
         .height(Length::Fill);
 
         // ── Right: selected team's schedule ──
         let header = column![
             text(format!("#{} {}", selected.rank, selected.name)).size(28),
-            text(&selected.record).size(16),
+            text(match self.ratings.get(&selected.slug) {
+                Some((rank, elo)) => format!("{}  ·  Elo {elo} (#{rank})", selected.record),
+                None => selected.record.clone(),
+            })
+            .size(16),
         ]
         .spacing(4);
 
@@ -311,12 +372,42 @@ impl App {
 
 // ───────────────────────── Widgets ─────────────────────────
 
+/// Shade for a finished game: pale for a routine result, deep for a big one.
+fn result_color(game: &Game) -> Option<Color> {
+    let (light, deep) = match game.outcome {
+        Outcome::Won => (WIN_LIGHT, WIN_DEEP),
+        Outcome::Lost => (LOSS_LIGHT, LOSS_DEEP),
+        Outcome::Upcoming => return None,
+    };
+    let t = game
+        .value
+        .map_or(0.5, |v| (v.abs() / VALUE_SCALE).clamp(0.0, 1.0));
+    Some(mix(light, deep, t))
+}
+
+fn mix(a: Color, b: Color, t: f32) -> Color {
+    Color::from_rgb(
+        a.r + (b.r - a.r) * t,
+        a.g + (b.g - a.g) * t,
+        a.b + (b.b - a.b) * t,
+    )
+}
+
+/// Black text on pale shades, white on deep ones (and on anything see-through over the
+/// black window).
+fn text_on(bg: Color) -> Color {
+    if bg.a * (0.299 * bg.r + 0.587 * bg.g + 0.114 * bg.b) > 0.5 {
+        Color::BLACK
+    } else {
+        Color::WHITE
+    }
+}
+
 fn game_row(game: &Game) -> Element<'_, Message> {
-    let tint = match game.outcome {
-        Outcome::Won => Some(GREEN),
-        Outcome::Lost => Some(RED),
-        Outcome::Upcoming if game.opp_rank.is_some() => Some(BLUE),
-        Outcome::Upcoming => None,
+    let (background, border) = match result_color(game) {
+        Some(c) => (c, c),
+        None if game.opp_rank.is_some() => (UPCOMING, UPCOMING_BORDER),
+        None => (Color::from_rgba(1.0, 1.0, 1.0, 0.04), Color::TRANSPARENT),
     };
 
     let opponent = match game.opp_rank {
@@ -343,13 +434,11 @@ fn game_row(game: &Game) -> Element<'_, Message> {
         .width(Length::Fill)
         .padding([14, 16])
         .style(move |_theme: &Theme| container::Style {
-            background: Some(Background::Color(match tint {
-                Some(c) => Color { a: 0.35, ..c },
-                None => Color::from_rgba(1.0, 1.0, 1.0, 0.04),
-            })),
+            background: Some(Background::Color(background)),
+            text_color: Some(text_on(background)),
             border: Border {
-                color: tint.unwrap_or(Color::TRANSPARENT),
-                width: if tint.is_some() { 1.0 } else { 0.0 },
+                color: border,
+                width: 1.0,
                 radius: 6.0.into(),
             },
             ..Default::default()
@@ -368,14 +457,7 @@ fn team_button_style(tint: Option<Color>, selected: bool, status: button::Status
             2.0,
         )
     } else if let Some(c) = tint {
-        (
-            Color {
-                a: 0.35 + bump,
-                ..c
-            },
-            c,
-            1.0,
-        )
+        (mix(c, Color::WHITE, bump), c, 1.0)
     } else {
         (
             Color::from_rgba(1.0, 1.0, 1.0, 0.04 + bump),
@@ -386,7 +468,7 @@ fn team_button_style(tint: Option<Color>, selected: bool, status: button::Status
 
     button::Style {
         background: Some(Background::Color(background)),
-        text_color: Color::WHITE,
+        text_color: if selected { Color::WHITE } else { text_on(background) },
         border: Border {
             color: border_color,
             width: border_width,
@@ -398,7 +480,7 @@ fn team_button_style(tint: Option<Color>, selected: bool, status: button::Status
 
 // ───────────────────────── Entry point ─────────────────────────
 
-/// Up/Down move through the list; Left/Right switch between CFP and AP.
+/// Up/Down move through the list; Left/Right step through CFP, AP and Elo.
 fn handle_event(event: Event, _status: event::Status, _window: window::Id) -> Option<Message> {
     let Event::Keyboard(keyboard::Event::KeyPressed { key, .. }) = event else {
         return None;
@@ -406,8 +488,8 @@ fn handle_event(event: Event, _status: event::Status, _window: window::Id) -> Op
     match key.as_ref() {
         keyboard::Key::Named(Named::ArrowUp) => Some(Message::Step(-1)),
         keyboard::Key::Named(Named::ArrowDown) => Some(Message::Step(1)),
-        keyboard::Key::Named(Named::ArrowLeft) => Some(Message::SetPoll(Poll::Cfp)),
-        keyboard::Key::Named(Named::ArrowRight) => Some(Message::SetPoll(Poll::Ap)),
+        keyboard::Key::Named(Named::ArrowLeft) => Some(Message::CyclePoll(-1)),
+        keyboard::Key::Named(Named::ArrowRight) => Some(Message::CyclePoll(1)),
         _ => None,
     }
 }

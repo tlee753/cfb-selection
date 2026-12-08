@@ -1,0 +1,139 @@
+rank,slug,name,record,elo
+1,georgia,Georgia,12-1,1875
+2,utah,Utah,13-0,1856
+3,notre-dame,Notre Dame,11-1,1832
+4,miami-fl,Miami (FL),11-2,1820
+5,wake-forest,Wake Forest,12-1,1808
+6,tennessee,Tennessee,10-2,1776
+7,texas-tech,Texas Tech,11-2,1767
+8,texas,Texas,10-3,1762
+9,indiana,Indiana,11-2,1759
+10,alabama,Alabama,9-3,1737
+11,byu,BYU,10-2,1734
+12,iowa,Iowa,10-2,1728
+13,boise-state,Boise State,11-2,1715
+14,usc,USC,9-3,1708
+15,new-mexico,New Mexico,11-2,1697
+16,ohio-state,Ohio State,8-4,1693
+17,oregon,Oregon,8-4,1686
+18,arizona,Arizona,9-3,1685
+19,houston,Houston,9-3,1685
+20,liberty,Liberty,11-2,1678
+21,ucla,UCLA,10-3,1677
+22,lsu,LSU,7-5,1674
+23,utsa,UTSA,11-2,1664
+24,ole-miss,Ole Miss,8-4,1662
+25,north-dakota-state,North Dakota State,10-3,1660
+26,louisville,Louisville,8-4,1651
+27,oklahoma,Oklahoma,8-4,1642
+28,wisconsin,Wisconsin,8-4,1638
+29,florida,Florida,8-4,1635
+30,oklahoma-state,Oklahoma State,8-4,1626
+31,washington,Washington,8-4,1626
+32,auburn,Auburn,8-4,1625
+33,georgia-southern,Georgia Southern,9-4,1624
+34,james-madison,James Madison,9-3,1616
+35,missouri,Missouri,7-5,1612
+36,kentucky,Kentucky,8-4,1601
+37,toledo,Toledo,11-2,1599
+38,jacksonville-state,Jacksonville State,10-3,1594
+39,baylor,Baylor,6-6,1591
+40,duke,Duke,7-5,1589
+41,clemson,Clemson,8-4,1583
+42,northwestern,Northwestern,7-5,1583
+43,nebraska,Nebraska,7-5,1582
+44,penn-state,Penn State,7-5,1581
+45,north-texas,North Texas,8-5,1580
+46,air-force,Air Force,9-3,1578
+47,louisiana,Louisiana,9-3,1575
+48,memphis,Memphis,8-4,1570
+49,florida-atlantic,Florida Atlantic,8-4,1570
+50,texas-state,Texas State,7-5,1569
+51,south-carolina,South Carolina,6-6,1566
+52,north-carolina,North Carolina,6-6,1565
+53,smu,SMU,7-5,1564
+54,louisiana-tech,Louisiana Tech,9-4,1560
+55,buffalo,Buffalo,9-4,1559
+56,tulsa,Tulsa,7-5,1555
+57,western-michigan,Western Michigan,8-4,1550
+58,unlv,UNLV,8-4,1546
+59,oregon-state,Oregon State,7-5,1536
+60,virginia,Virginia,7-5,1535
+61,stanford,Stanford,7-5,1535
+62,cincinnati,Cincinnati,6-6,1528
+63,illinois,Illinois,6-6,1510
+64,army,Army,6-5,1509
+65,uconn,UConn,7-5,1508
+66,iowa-state,Iowa State,6-6,1507
+67,ohio,Ohio,8-4,1504
+68,miami-oh,Miami (OH),8-4,1500
+69,tcu,TCU,5-7,1497
+70,south-florida,South Florida,7-5,1494
+71,michigan,Michigan,6-6,1493
+72,arizona-state,Arizona State,6-6,1490
+73,mississippi-state,Mississippi State,5-7,1485
+74,fresno-state,Fresno State,6-6,1484
+75,south-alabama,South Alabama,7-5,1479
+76,ucf,UCF,6-6,1478
+77,arkansas,Arkansas,4-8,1477
+78,central-michigan,Central Michigan,6-6,1466
+79,wyoming,Wyoming,7-5,1465
+80,navy,Navy,5-6,1464
+81,pittsburgh,Pittsburgh,6-6,1463
+82,colorado,Colorado,5-7,1463
+83,texas-am,Texas A&M,4-8,1460
+84,michigan-state,Michigan State,4-8,1459
+85,virginia-tech,Virginia Tech,6-6,1458
+86,florida-state,Florida State,5-7,1456
+87,west-virginia,West Virginia,5-7,1450
+88,kennesaw-state,Kennesaw State,6-6,1449
+89,kansas,Kansas,4-8,1445
+90,minnesota,Minnesota,6-6,1445
+91,uab,UAB,6-6,1444
+92,east-carolina,East Carolina,7-5,1444
+93,delaware,Delaware,6-6,1443
+94,tulane,Tulane,6-6,1440
+95,nc-state,NC State,5-7,1440
+96,marshall,Marshall,7-5,1438
+97,middle-tennessee,Middle Tennessee,7-5,1431
+98,boston-college,Boston College,5-7,1426
+99,georgia-state,Georgia State,5-7,1419
+100,san-diego-state,San Diego State,6-7,1417
+101,maryland,Maryland,4-8,1410
+102,app-state,App State,7-5,1409
+103,florida-international,Florida International,5-7,1408
+104,purdue,Purdue,3-9,1404
+105,vanderbilt,Vanderbilt,4-8,1402
+106,syracuse,Syracuse,5-7,1396
+107,kansas-state,Kansas State,4-8,1394
+108,utah-state,Utah State,5-7,1393
+109,massachusetts,Massachusetts,6-6,1383
+110,arkansas-state,Arkansas State,5-7,1381
+111,nevada,Nevada,5-7,1373
+112,california,California,4-8,1371
+113,georgia-tech,Georgia Tech,3-9,1368
+114,san-josé-state,San José State,5-8,1365
+115,coastal-carolina,Coastal Carolina,4-8,1361
+116,eastern-michigan,Eastern Michigan,5-7,1358
+117,western-kentucky,Western Kentucky,4-8,1336
+118,washington-state,Washington State,3-9,1328
+119,southern-miss,Southern Miss,4-8,1324
+120,hawaii,Hawai'i,4-8,1319
+121,colorado-state,Colorado State,3-9,1315
+122,missouri-state,Missouri State,4-8,1302
+123,troy,Troy,4-8,1301
+124,rutgers,Rutgers,3-9,1300
+125,old-dominion,Old Dominion,3-9,1289
+126,bowling-green,Bowling Green,3-9,1275
+127,temple,Temple,3-9,1272
+128,ball-state,Ball State,3-9,1269
+129,new-mexico-state,New Mexico State,3-9,1268
+130,rice,Rice,2-10,1267
+131,kent-state,Kent State,3-9,1249
+132,charlotte,Charlotte,1-11,1215
+133,ul-monroe,UL Monroe,2-10,1209
+134,akron,Akron,2-10,1202
+135,sacramento-state,Sacramento State,2-10,1189
+136,sam-houston,Sam Houston,1-11,1155
+137,utep,UTEP,1-11,1146
+138,northern-illinois,Northern Illinois,1-11,1131

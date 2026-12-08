@@ -1,357 +1,412 @@
-team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score
-georgia,Sep 5 2026,,tennessee-state,Tennessee State,,W,63,3
-georgia,Sep 12 2026,,western-kentucky,Western Kentucky,,W,70,20
-georgia,Sep 19 2026,@,arkansas,Arkansas,,W,45,17
-georgia,Sep 26 2026,,oklahoma,Oklahoma,14,W,41,13
-georgia,Oct 3 2026,,vanderbilt,Vanderbilt,,W,38,14
-georgia,Oct 10 2026,@,alabama,Alabama,13,W,20,17
-georgia,Oct 17 2026,,auburn,Auburn,23,L,24,27
-georgia,Oct 31 2026,N,florida,Florida,19,W,27,8
-georgia,Nov 7 2026,@,ole-miss,Ole Miss,21,W,42,7
-georgia,Nov 14 2026,,missouri,Missouri,,W,48,21
-georgia,Nov 21 2026,@,south-carolina,South Carolina,,W,34,6
-georgia,Nov 28 2026,,georgia-tech,Georgia Tech,,W,63,0
-georgia,Dec 5 2026,N,texas,Texas,5,W,34,17
-utah,Sep 3 2026,,idaho,Idaho,,W,66,14
-utah,Sep 12 2026,,arkansas,Arkansas,,W,43,10
-utah,Sep 19 2026,,utah-state,Utah State,,W,33,0
-utah,Sep 26 2026,@,iowa-state,Iowa State,,W,31,17
-utah,Oct 10 2026,,kansas,Kansas,,W,41,24
-utah,Oct 17 2026,@,colorado,Colorado,,W,27,24
-utah,Oct 24 2026,,houston,Houston,18,W,21,13
-utah,Oct 31 2026,@,cincinnati,Cincinnati,,W,49,25
-utah,Nov 7 2026,,byu,BYU,8,W,28,20
-utah,Nov 14 2026,@,arizona,Arizona,16,W,40,39
-utah,Nov 21 2026,@,tcu,TCU,,W,38,17
-utah,Nov 27 2026,,west-virginia,West Virginia,,W,52,28
-utah,Dec 4 2026,N,texas-tech,Texas Tech,10,W,34,33
-notre-dame,Sep 6 2026,N,wisconsin,Wisconsin,25,W,41,13
-notre-dame,Sep 12 2026,,rice,Rice,,W,52,0
-notre-dame,Sep 19 2026,,michigan-state,Michigan State,,W,27,10
-notre-dame,Sep 26 2026,@,purdue,Purdue,,W,49,10
-notre-dame,Oct 3 2026,@,north-carolina,North Carolina,,W,37,26
-notre-dame,Oct 10 2026,,stanford,Stanford,,W,58,7
-notre-dame,Oct 17 2026,@,byu,BYU,8,L,24,28
-notre-dame,Oct 31 2026,N,navy,Navy,,W,35,13
-notre-dame,Nov 7 2026,,miami-fl,Miami,7,W,31,24
-notre-dame,Nov 14 2026,,boston-college,Boston College,,W,41,7
-notre-dame,Nov 21 2026,,smu,SMU,,W,24,3
-notre-dame,Nov 28 2026,@,syracuse,Syracuse,,W,52,17
-wake-forest,Sep 3 2026,,akron,Akron,,W,38,16
-wake-forest,Sep 12 2026,@,purdue,Purdue,,W,38,36
-wake-forest,Sep 18 2026,,miami-fl,Miami,7,L,20,33
-wake-forest,Sep 26 2026,@,louisville,Louisville,,W,30,27
-wake-forest,Oct 3 2026,,stanford,Stanford,,W,57,3
-wake-forest,Oct 10 2026,@,nc-state,NC State,,W,38,14
-wake-forest,Oct 17 2026,@,california,California,,W,41,7
-wake-forest,Oct 31 2026,,virginia,Virginia,,W,51,7
-wake-forest,Nov 7 2026,,merrimack,Merrimack,,W,77,0
-wake-forest,Nov 14 2026,@,smu,SMU,,W,49,7
-wake-forest,Nov 21 2026,@,georgia-tech,Georgia Tech,,W,50,29
-wake-forest,Nov 28 2026,,duke,Duke,,W,31,7
-wake-forest,Dec 5 2026,N,miami-fl,Miami,7,W,34,31
-texas,Sep 5 2026,,texas-state,Texas State,,W,59,7
-texas,Sep 12 2026,,ohio-state,Ohio State,20,W,24,23
-texas,Sep 19 2026,,utsa,UTSA,,W,30,6
-texas,Sep 26 2026,@,tennessee,Tennessee,6,W,20,17
-texas,Oct 10 2026,N,oklahoma,Oklahoma,14,L,24,27
-texas,Oct 17 2026,,florida,Florida,19,L,24,27
-texas,Oct 24 2026,,ole-miss,Ole Miss,21,W,34,27
-texas,Oct 31 2026,,mississippi-state,Mississippi State,,W,31,3
-texas,Nov 7 2026,@,missouri,Missouri,,W,34,20
-texas,Nov 14 2026,@,lsu,LSU,,W,22,21
-texas,Nov 21 2026,,arkansas,Arkansas,,W,45,3
-texas,Nov 27 2026,@,texas-am,Texas A&M,,W,16,6
-texas,Dec 5 2026,N,georgia,Georgia,1,L,17,34
-texas,Dec 19 2026,,boise-state,Boise State,21,,,
-tennessee,Sep 5 2026,,furman,Furman,,W,56,9
-tennessee,Sep 12 2026,@,georgia-tech,Georgia Tech,,W,45,24
-tennessee,Sep 19 2026,,kennesaw-state,Kennesaw State,,W,42,9
-tennessee,Sep 26 2026,,texas,Texas,5,L,17,20
-tennessee,Oct 3 2026,,auburn,Auburn,23,W,24,14
-tennessee,Oct 10 2026,@,arkansas,Arkansas,,W,24,17
-tennessee,Oct 17 2026,,alabama,Alabama,13,W,26,10
-tennessee,Oct 24 2026,@,south-carolina,South Carolina,,L,24,27
-tennessee,Nov 7 2026,,kentucky,Kentucky,24,W,34,6
-tennessee,Nov 14 2026,@,texas-am,Texas A&M,,W,22,7
-tennessee,Nov 21 2026,,lsu,LSU,,W,27,13
-tennessee,Nov 28 2026,@,vanderbilt,Vanderbilt,,W,26,12
-tennessee,Dec 19 2026,,iowa,Iowa,11,,,
-miami-fl,Sep 4 2026,@,stanford,Stanford,,W,45,6
-miami-fl,Sep 10 2026,,florida-am,Florida A&M,,W,77,7
-miami-fl,Sep 18 2026,@,wake-forest,Wake Forest,4,W,33,20
-miami-fl,Sep 26 2026,,central-michigan,Central Michigan,,W,52,3
-miami-fl,Oct 3 2026,@,clemson,Clemson,,W,41,13
-miami-fl,Oct 17 2026,,florida-state,Florida State,,W,43,35
-miami-fl,Oct 24 2026,,pittsburgh,Pittsburgh,,W,52,23
-miami-fl,Oct 31 2026,@,north-carolina,North Carolina,,W,38,35
-miami-fl,Nov 7 2026,@,notre-dame,Notre Dame,3,L,24,31
-miami-fl,Nov 14 2026,,duke,Duke,,W,36,25
-miami-fl,Nov 21 2026,,virginia-tech,Virginia Tech,,W,28,20
-miami-fl,Nov 28 2026,,boston-college,Boston College,,W,45,11
-miami-fl,Dec 5 2026,N,wake-forest,Wake Forest,4,L,31,34
-miami-fl,Dec 19 2026,,texas-tech,Texas Tech,10,,,
-byu,Sep 5 2026,,utah-tech,Utah Tech,,W,63,7
-byu,Sep 12 2026,,arizona,Arizona,16,W,28,17
-byu,Sep 19 2026,@,colorado-state,Colorado State,,W,41,23
-byu,Oct 3 2026,@,tcu,TCU,,W,17,10
-byu,Oct 9 2026,,iowa-state,Iowa State,,W,24,10
-byu,Oct 17 2026,,notre-dame,Notre Dame,3,W,28,24
-byu,Oct 24 2026,@,ucf,UCF,,L,31,39
-byu,Oct 31 2026,,arizona-state,Arizona State,,W,27,20
-byu,Nov 7 2026,@,utah,Utah,2,L,20,28
-byu,Nov 14 2026,,baylor,Baylor,,W,28,7
-byu,Nov 21 2026,@,kansas,Kansas,,W,31,29
-byu,Nov 28 2026,,cincinnati,Cincinnati,,W,42,10
-byu,Dec 18 2026,,indiana,Indiana,9,,,
-indiana,Sep 5 2026,,north-texas,North Texas,,W,52,16
-indiana,Sep 12 2026,,howard,Howard,,W,55,0
-indiana,Sep 19 2026,,western-kentucky,Western Kentucky,,W,38,0
-indiana,Sep 25 2026,,northwestern,Northwestern,,W,29,23
-indiana,Oct 3 2026,@,rutgers,Rutgers,,W,47,15
-indiana,Oct 10 2026,@,nebraska,Nebraska,,W,20,17
-indiana,Oct 17 2026,,ohio-state,Ohio State,20,L,15,19
-indiana,Oct 24 2026,@,michigan,Michigan,,W,13,6
-indiana,Oct 31 2026,,minnesota,Minnesota,,W,23,16
-indiana,Nov 14 2026,,usc,USC,12,W,27,13
-indiana,Nov 21 2026,@,washington,Washington,22,L,24,27
-indiana,Nov 28 2026,,purdue,Purdue,,W,41,14
-indiana,Dec 5 2026,N,ucla,UCLA,15,W,31,21
-indiana,Dec 18 2026,@,byu,BYU,8,,,
-texas-tech,Sep 5 2026,,abilene-christian,Abilene Christian,,W,33,10
-texas-tech,Sep 12 2026,@,oregon-state,Oregon State,,W,35,24
-texas-tech,Sep 18 2026,,houston,Houston,18,W,28,26
-texas-tech,Sep 26 2026,,sam-houston,Sam Houston,,W,49,14
-texas-tech,Oct 3 2026,@,colorado,Colorado,,W,29,7
-texas-tech,Oct 17 2026,,arizona-state,Arizona State,,W,53,25
-texas-tech,Oct 24 2026,@,cincinnati,Cincinnati,,L,24,37
-texas-tech,Oct 31 2026,,arizona,Arizona,16,W,34,26
-texas-tech,Nov 7 2026,,west-virginia,West Virginia,,W,53,48
-texas-tech,Nov 14 2026,@,oklahoma-state,Oklahoma State,,W,52,27
-texas-tech,Nov 21 2026,@,baylor,Baylor,,W,20,10
-texas-tech,Nov 26 2026,,tcu,TCU,,W,48,27
-texas-tech,Dec 4 2026,N,utah,Utah,2,L,33,34
-texas-tech,Dec 19 2026,@,miami-fl,Miami,7,,,
-iowa,Sep 5 2026,,northern-illinois,Northern Illinois,,W,40,0
-iowa,Sep 12 2026,,iowa-state,Iowa State,,W,16,13
-iowa,Sep 19 2026,,northern-iowa,Northern Iowa,,W,55,0
-iowa,Sep 26 2026,@,michigan,Michigan,,W,20,19
-iowa,Oct 3 2026,,ohio-state,Ohio State,20,L,14,31
-iowa,Oct 9 2026,@,washington,Washington,22,W,41,24
-iowa,Oct 24 2026,@,minnesota,Minnesota,,L,10,13
-iowa,Oct 31 2026,,wisconsin,Wisconsin,25,W,30,0
-iowa,Nov 7 2026,@,northwestern,Northwestern,,W,24,10
-iowa,Nov 14 2026,,purdue,Purdue,,W,28,7
-iowa,Nov 21 2026,@,illinois,Illinois,,W,34,17
-iowa,Nov 27 2026,,nebraska,Nebraska,,W,31,7
-iowa,Dec 19 2026,@,tennessee,Tennessee,6,,,
-usc,Aug 29 2026,,san-josé-state,San José State,,W,42,26
-usc,Sep 4 2026,,fresno-state,Fresno State,,W,39,0
-usc,Sep 12 2026,,louisiana,Louisiana,,W,49,30
-usc,Sep 19 2026,@,rutgers,Rutgers,,W,42,35
-usc,Sep 26 2026,,oregon,Oregon,17,L,27,41
-usc,Oct 3 2026,,washington,Washington,22,W,25,21
-usc,Oct 10 2026,@,penn-state,Penn State,,W,31,23
-usc,Oct 24 2026,@,wisconsin,Wisconsin,25,L,7,24
-usc,Oct 31 2026,,ohio-state,Ohio State,20,W,30,18
-usc,Nov 14 2026,@,indiana,Indiana,9,L,13,27
-usc,Nov 21 2026,,maryland,Maryland,,W,35,21
-usc,Nov 28 2026,@,ucla,UCLA,15,W,45,10
-usc,Dec 31 2026,N,ole-miss,Ole Miss,21,,,
-alabama,Sep 5 2026,,east-carolina,East Carolina,,W,48,10
-alabama,Sep 12 2026,@,kentucky,Kentucky,24,W,45,17
-alabama,Sep 19 2026,,florida-state,Florida State,,W,50,36
-alabama,Sep 26 2026,,south-carolina,South Carolina,,W,49,18
-alabama,Oct 3 2026,@,mississippi-state,Mississippi State,,W,56,23
-alabama,Oct 10 2026,,georgia,Georgia,1,L,17,20
-alabama,Oct 17 2026,@,tennessee,Tennessee,6,L,10,26
-alabama,Oct 24 2026,,texas-am,Texas A&M,,W,31,20
-alabama,Nov 7 2026,@,lsu,LSU,,W,31,13
-alabama,Nov 14 2026,@,vanderbilt,Vanderbilt,,W,21,6
-alabama,Nov 21 2026,,chattanooga,Chattanooga,,W,47,0
-alabama,Nov 28 2026,,auburn,Auburn,23,L,23,30
-alabama,Dec 18 2026,N,cincinnati,Cincinnati,,,,
-oklahoma,Sep 4 2026,,utep,UTEP,,W,51,0
-oklahoma,Sep 12 2026,@,michigan,Michigan,,L,10,17
-oklahoma,Sep 19 2026,,new-mexico,New Mexico,25,W,14,6
-oklahoma,Sep 26 2026,@,georgia,Georgia,1,L,13,41
-oklahoma,Oct 10 2026,N,texas,Texas,5,W,27,24
-oklahoma,Oct 17 2026,,kentucky,Kentucky,24,L,13,21
-oklahoma,Oct 24 2026,@,mississippi-state,Mississippi State,,W,23,15
-oklahoma,Oct 31 2026,,south-carolina,South Carolina,,L,25,42
-oklahoma,Nov 7 2026,@,florida,Florida,19,W,23,7
-oklahoma,Nov 15 2026,,ole-miss,Ole Miss,21,W,24,17
-oklahoma,Nov 21 2026,,texas-am,Texas A&M,,W,28,7
-oklahoma,Nov 28 2026,@,missouri,Missouri,,W,34,31
-oklahoma,Jan 2 2027,N,wisconsin,Wisconsin,25,,,
-ucla,Sep 5 2026,@,california,California,,W,45,24
-ucla,Sep 12 2026,,san-diego-state,San Diego State,,W,28,10
-ucla,Sep 19 2026,,purdue,Purdue,,W,52,38
-ucla,Sep 26 2026,@,maryland,Maryland,,W,54,3
-ucla,Oct 10 2026,@,oregon,Oregon,17,W,17,15
-ucla,Oct 17 2026,,wisconsin,Wisconsin,25,W,17,7
-ucla,Oct 24 2026,,michigan-state,Michigan State,,W,28,10
-ucla,Oct 31 2026,,nevada,Nevada,,W,27,0
-ucla,Nov 7 2026,@,minnesota,Minnesota,,W,34,20
-ucla,Nov 13 2026,,illinois,Illinois,,W,22,14
-ucla,Nov 21 2026,@,michigan,Michigan,,L,16,18
-ucla,Nov 28 2026,,usc,USC,12,L,10,45
-ucla,Dec 5 2026,N,indiana,Indiana,9,L,21,31
-ucla,Dec 31 2026,N,smu,SMU,,,,
-arizona,Sep 5 2026,,northern-arizona,Northern Arizona,,W,35,7
-arizona,Sep 12 2026,@,byu,BYU,8,L,17,28
-arizona,Sep 19 2026,,northern-illinois,Northern Illinois,,W,42,17
-arizona,Sep 26 2026,@,washington-state,Washington State,,W,34,24
-arizona,Oct 3 2026,,cincinnati,Cincinnati,,W,34,7
-arizona,Oct 10 2026,@,west-virginia,West Virginia,,W,52,31
-arizona,Oct 24 2026,,iowa-state,Iowa State,,W,39,3
-arizona,Oct 31 2026,@,texas-tech,Texas Tech,10,L,26,34
-arizona,Nov 6 2026,,tcu,TCU,,W,29,28
-arizona,Nov 14 2026,,utah,Utah,2,L,39,40
-arizona,Nov 21 2026,@,kansas-state,Kansas State,,W,35,28
-arizona,Nov 28 2026,,arizona-state,Arizona State,,W,42,21
-arizona,Dec 28 2026,N,duke,Duke,,,,
-oregon,Sep 5 2026,,boise-state,Boise State,21,W,34,27
-oregon,Sep 12 2026,@,oklahoma-state,Oklahoma State,,L,31,39
-oregon,Sep 18 2026,,portland-state,Portland State,,W,84,0
-oregon,Sep 26 2026,@,usc,USC,12,W,41,27
-oregon,Oct 10 2026,,ucla,UCLA,15,L,15,17
-oregon,Oct 17 2026,,nebraska,Nebraska,,W,17,14
-oregon,Oct 24 2026,@,illinois,Illinois,,L,10,21
-oregon,Oct 31 2026,,northwestern,Northwestern,,W,34,26
-oregon,Nov 7 2026,@,ohio-state,Ohio State,20,W,41,28
-oregon,Nov 14 2026,,michigan,Michigan,,W,31,7
-oregon,Nov 20 2026,@,michigan-state,Michigan State,,W,45,7
-oregon,Nov 28 2026,,washington,Washington,22,L,27,33
-oregon,Dec 29 2026,N,houston,Houston,18,,,
-houston,Sep 5 2026,,oregon-state,Oregon State,,W,33,20
-houston,Sep 12 2026,,southern,Southern,,W,77,6
-houston,Sep 18 2026,@,texas-tech,Texas Tech,10,L,26,28
-houston,Sep 26 2026,@,georgia-southern,Georgia Southern,,W,42,28
-houston,Oct 3 2026,,ucf,UCF,,W,27,17
-houston,Oct 10 2026,@,kansas-state,Kansas State,,W,35,16
-houston,Oct 17 2026,,oklahoma-state,Oklahoma State,,W,35,32
-houston,Oct 24 2026,@,utah,Utah,2,L,13,21
-houston,Nov 7 2026,,cincinnati,Cincinnati,,W,31,24
-houston,Nov 13 2026,@,colorado,Colorado,,L,32,42
-houston,Nov 21 2026,@,west-virginia,West Virginia,,W,34,31
-houston,Nov 28 2026,,baylor,Baylor,,W,30,27
-houston,Dec 29 2026,N,oregon,Oregon,17,,,
-florida,Sep 5 2026,,florida-atlantic,Florida Atlantic,,W,66,21
-florida,Sep 12 2026,,campbell,Campbell,,W,52,3
-florida,Sep 19 2026,@,auburn,Auburn,23,W,44,39
-florida,Sep 26 2026,,ole-miss,Ole Miss,21,W,52,28
-florida,Oct 3 2026,@,missouri,Missouri,,L,17,45
-florida,Oct 10 2026,,south-carolina,South Carolina,,L,19,38
-florida,Oct 17 2026,@,texas,Texas,5,W,27,24
-florida,Oct 31 2026,N,georgia,Georgia,1,L,8,27
-florida,Nov 7 2026,,oklahoma,Oklahoma,14,L,7,23
-florida,Nov 14 2026,@,kentucky,Kentucky,24,W,21,14
-florida,Nov 21 2026,,vanderbilt,Vanderbilt,,W,34,27
-florida,Nov 27 2026,@,florida-state,Florida State,,W,26,10
-florida,Dec 31 2026,N,nebraska,Nebraska,,,,
-ohio-state,Sep 5 2026,,ball-state,Ball State,,W,56,3
-ohio-state,Sep 12 2026,@,texas,Texas,5,L,23,24
-ohio-state,Sep 19 2026,,kent-state,Kent State,,W,59,3
-ohio-state,Sep 26 2026,,illinois,Illinois,,W,42,19
-ohio-state,Oct 3 2026,@,iowa,Iowa,11,W,31,14
-ohio-state,Oct 10 2026,,maryland,Maryland,,W,45,16
-ohio-state,Oct 17 2026,@,indiana,Indiana,9,W,19,15
-ohio-state,Oct 31 2026,@,usc,USC,12,L,18,30
-ohio-state,Nov 7 2026,,oregon,Oregon,17,L,28,41
-ohio-state,Nov 14 2026,,northwestern,Northwestern,,W,28,19
-ohio-state,Nov 21 2026,@,nebraska,Nebraska,,L,28,31
-ohio-state,Nov 28 2026,,michigan,Michigan,,W,45,0
-ole-miss,Sep 6 2026,N,louisville,Louisville,,W,41,38
-ole-miss,Sep 12 2026,,charlotte,Charlotte,,W,41,9
-ole-miss,Sep 19 2026,,lsu,LSU,,W,32,24
-ole-miss,Sep 26 2026,@,florida,Florida,19,L,28,52
-ole-miss,Oct 10 2026,@,vanderbilt,Vanderbilt,,W,52,17
-ole-miss,Oct 17 2026,,missouri,Missouri,,W,31,3
-ole-miss,Oct 24 2026,@,texas,Texas,5,L,27,34
-ole-miss,Oct 31 2026,,auburn,Auburn,23,W,45,15
-ole-miss,Nov 7 2026,,georgia,Georgia,1,L,7,42
-ole-miss,Nov 15 2026,@,oklahoma,Oklahoma,14,L,17,24
-ole-miss,Nov 21 2026,,wofford,Wofford,,W,59,17
-ole-miss,Nov 27 2026,,mississippi-state,Mississippi State,,W,41,17
-ole-miss,Dec 31 2026,N,usc,USC,12,,,
-washington,Sep 6 2026,,washington-state,Washington State,,W,24,10
-washington,Sep 12 2026,,utah-state,Utah State,,W,16,14
-washington,Sep 19 2026,,eastern-washington,Eastern Washington,,W,48,16
-washington,Sep 26 2026,,minnesota,Minnesota,,L,24,27
-washington,Oct 3 2026,@,usc,USC,12,L,21,25
-washington,Oct 9 2026,,iowa,Iowa,11,L,24,41
-washington,Oct 16 2026,@,purdue,Purdue,,W,38,26
-washington,Oct 31 2026,@,nebraska,Nebraska,,W,17,10
-washington,Nov 7 2026,,penn-state,Penn State,,L,25,28
-washington,Nov 14 2026,@,michigan-state,Michigan State,,W,21,14
-washington,Nov 21 2026,,indiana,Indiana,9,W,27,24
-washington,Nov 28 2026,@,oregon,Oregon,17,W,33,27
-washington,Dec 22 2026,N,arizona-state,Arizona State,,,,
-auburn,Sep 5 2026,N,baylor,Baylor,,W,17,16
-auburn,Sep 12 2026,,southern-miss,Southern Miss,,W,43,8
-auburn,Sep 19 2026,,florida,Florida,19,L,39,44
-auburn,Sep 26 2026,,vanderbilt,Vanderbilt,,W,21,15
-auburn,Oct 3 2026,@,tennessee,Tennessee,6,L,14,24
-auburn,Oct 17 2026,@,georgia,Georgia,1,W,27,24
-auburn,Oct 24 2026,,lsu,LSU,,L,17,38
-auburn,Oct 31 2026,@,ole-miss,Ole Miss,21,L,15,45
-auburn,Nov 7 2026,,arkansas,Arkansas,,W,26,23
-auburn,Nov 14 2026,@,mississippi-state,Mississippi State,,W,41,9
-auburn,Nov 21 2026,,samford,Samford,,W,59,17
-auburn,Nov 28 2026,@,alabama,Alabama,13,W,30,23
-auburn,Dec 30 2026,N,louisville,Louisville,,,,
-kentucky,Sep 5 2026,,youngstown-state,Youngstown State,,W,45,13
-kentucky,Sep 12 2026,,alabama,Alabama,13,L,17,45
-kentucky,Sep 19 2026,@,texas-am,Texas A&M,,W,31,21
-kentucky,Sep 26 2026,,south-alabama,South Alabama,,W,45,21
-kentucky,Oct 3 2026,@,south-carolina,South Carolina,,W,35,34
-kentucky,Oct 10 2026,,lsu,LSU,,W,35,34
-kentucky,Oct 17 2026,@,oklahoma,Oklahoma,14,W,21,13
-kentucky,Oct 24 2026,,vanderbilt,Vanderbilt,,W,34,17
-kentucky,Nov 7 2026,@,tennessee,Tennessee,6,L,6,34
-kentucky,Nov 14 2026,,florida,Florida,19,L,14,21
-kentucky,Nov 21 2026,@,missouri,Missouri,,L,14,28
-kentucky,Nov 28 2026,,louisville,Louisville,,W,24,21
-kentucky,Dec 30 2026,N,penn-state,Penn State,,,,
-wisconsin,Sep 6 2026,N,notre-dame,Notre Dame,3,L,13,41
-wisconsin,Sep 12 2026,,western-illinois,Western Illinois,,W,36,9
-wisconsin,Sep 19 2026,,eastern-michigan,Eastern Michigan,,W,54,10
-wisconsin,Sep 26 2026,@,penn-state,Penn State,,W,24,20
-wisconsin,Oct 3 2026,,michigan-state,Michigan State,,W,31,3
-wisconsin,Oct 17 2026,@,ucla,UCLA,15,L,7,17
-wisconsin,Oct 24 2026,,usc,USC,12,W,24,7
-wisconsin,Oct 31 2026,@,iowa,Iowa,11,L,0,30
-wisconsin,Nov 7 2026,,rutgers,Rutgers,,W,31,10
-wisconsin,Nov 14 2026,@,maryland,Maryland,,L,21,24
-wisconsin,Nov 21 2026,@,purdue,Purdue,,W,42,10
-wisconsin,Nov 27 2026,,minnesota,Minnesota,,W,28,5
-wisconsin,Jan 2 2027,N,oklahoma,Oklahoma,14,,,
-boise-state,Sep 5 2026,@,oregon,Oregon,17,L,27,34
-boise-state,Sep 12 2026,,memphis,Memphis,,W,38,20
-boise-state,Sep 19 2026,,south-dakota,South Dakota,,W,38,24
-boise-state,Sep 26 2026,@,western-michigan,Western Michigan,,W,32,7
-boise-state,Oct 3 2026,,utah-state,Utah State,,W,37,18
-boise-state,Oct 10 2026,@,fresno-state,Fresno State,,W,38,31
-boise-state,Oct 24 2026,@,washington-state,Washington State,,W,31,10
-boise-state,Oct 31 2026,,texas-state,Texas State,,W,46,45
-boise-state,Nov 7 2026,@,colorado-state,Colorado State,,W,64,38
-boise-state,Nov 14 2026,,oregon-state,Oregon State,,W,46,41
-boise-state,Nov 21 2026,,san-diego-state,San Diego State,,L,20,22
-boise-state,Nov 28 2026,@,colorado-state,Colorado State,,W,49,28
-boise-state,Dec 4 2026,,san-diego-state,San Diego State,,W,28,17
-boise-state,Dec 19 2026,@,texas,Texas,5,,,
-new-mexico,Sep 5 2026,,central-michigan,Central Michigan,,W,38,7
-new-mexico,Sep 12 2026,,mercyhurst,Mercyhurst,,W,70,7
-new-mexico,Sep 19 2026,@,oklahoma,Oklahoma,14,L,6,14
-new-mexico,Sep 26 2026,@,new-mexico-state,New Mexico State,,W,42,18
-new-mexico,Oct 3 2026,,utep,UTEP,,W,61,7
-new-mexico,Oct 17 2026,@,hawaii,Hawai'i,,W,21,10
-new-mexico,Oct 24 2026,,north-dakota-state,North Dakota State,,W,21,16
-new-mexico,Oct 31 2026,@,san-josé-state,San José State,,W,21,16
-new-mexico,Nov 6 2026,@,nevada,Nevada,,W,31,3
-new-mexico,Nov 14 2026,,unlv,UNLV,,L,17,21
-new-mexico,Nov 20 2026,@,wyoming,Wyoming,,W,24,17
-new-mexico,Nov 27 2026,,air-force,Air Force,,W,42,19
-new-mexico,Dec 4 2026,,north-dakota-state,North Dakota State,,W,30,27
-new-mexico,Dec 23 2026,N,liberty,Liberty,,,,
+team,date,site,opp_slug,opp_name,opp_rank,result,score,opp_score,value
+georgia,Sep 5 2026,,tennessee-state,Tennessee State,,W,63,3,1.3
+georgia,Sep 12 2026,,western-kentucky,Western Kentucky,,W,70,20,9.8
+georgia,Sep 19 2026,@,arkansas,Arkansas,,W,45,17,35.6
+georgia,Sep 26 2026,,oklahoma,Oklahoma,14,W,41,13,47.8
+georgia,Oct 3 2026,,vanderbilt,Vanderbilt,,W,38,14,11.8
+georgia,Oct 10 2026,@,alabama,Alabama,13,W,20,17,51.2
+georgia,Oct 17 2026,,auburn,Auburn,23,L,24,27,-137.3
+georgia,Oct 31 2026,N,florida,Florida,19,W,27,8,54.2
+georgia,Nov 7 2026,@,ole-miss,Ole Miss,21,W,42,7,96.1
+georgia,Nov 14 2026,,missouri,Missouri,,W,48,21,40.3
+georgia,Nov 21 2026,@,south-carolina,South Carolina,,W,34,6,56.9
+georgia,Nov 28 2026,,georgia-tech,Georgia Tech,,W,63,0,12.6
+georgia,Dec 5 2026,N,texas,Texas,5,W,34,17,94.4
+utah,Sep 3 2026,,idaho,Idaho,,W,66,14,1.4
+utah,Sep 12 2026,,arkansas,Arkansas,,W,43,10,22.5
+utah,Sep 19 2026,,utah-state,Utah State,,W,33,0,13.8
+utah,Sep 26 2026,@,iowa-state,Iowa State,,W,31,17,37.1
+utah,Oct 10 2026,,kansas,Kansas,,W,41,24,15.3
+utah,Oct 17 2026,@,colorado,Colorado,,W,27,24,15.0
+utah,Oct 24 2026,,houston,Houston,18,W,21,13,42.7
+utah,Oct 31 2026,@,cincinnati,Cincinnati,,W,49,25,49.3
+utah,Nov 7 2026,,byu,BYU,8,W,28,20,53.9
+utah,Nov 14 2026,@,arizona,Arizona,16,W,40,39,22.4
+utah,Nov 21 2026,@,tcu,TCU,,W,38,17,40.2
+utah,Nov 27 2026,,west-virginia,West Virginia,,W,52,28,17.5
+utah,Dec 4 2026,N,texas-tech,Texas Tech,10,W,34,33,24.9
+notre-dame,Sep 6 2026,N,wisconsin,Wisconsin,25,W,41,13,76.2
+notre-dame,Sep 12 2026,,rice,Rice,,W,52,0,8.5
+notre-dame,Sep 19 2026,,michigan-state,Michigan State,,W,27,10,19.0
+notre-dame,Sep 26 2026,@,purdue,Purdue,,W,49,10,33.0
+notre-dame,Oct 3 2026,@,north-carolina,North Carolina,,W,37,26,51.6
+notre-dame,Oct 10 2026,,stanford,Stanford,,W,58,7,39.6
+notre-dame,Oct 17 2026,@,byu,BYU,8,L,24,28,-92.3
+notre-dame,Oct 31 2026,N,navy,Navy,,W,35,13,28.8
+notre-dame,Nov 7 2026,,miami-fl,Miami,7,W,31,24,81.7
+notre-dame,Nov 14 2026,,boston-college,Boston College,,W,41,7,19.3
+notre-dame,Nov 21 2026,,smu,SMU,,W,24,3,36.2
+notre-dame,Nov 28 2026,@,syracuse,Syracuse,,W,52,17,30.6
+wake-forest,Sep 3 2026,,akron,Akron,,W,38,16,5.2
+wake-forest,Sep 12 2026,@,purdue,Purdue,,W,38,36,11.2
+wake-forest,Sep 18 2026,,miami-fl,Miami,7,L,20,33,-151.1
+wake-forest,Sep 26 2026,@,louisville,Louisville,,W,30,27,47.2
+wake-forest,Oct 3 2026,,stanford,Stanford,,W,57,3,45.8
+wake-forest,Oct 10 2026,@,nc-state,NC State,,W,38,14,39.9
+wake-forest,Oct 17 2026,@,california,California,,W,41,7,30.2
+wake-forest,Oct 31 2026,,virginia,Virginia,,W,51,7,43.6
+wake-forest,Nov 7 2026,,merrimack,Merrimack,,W,77,0,2.0
+wake-forest,Nov 14 2026,@,smu,SMU,,W,49,7,87.1
+wake-forest,Nov 21 2026,@,georgia-tech,Georgia Tech,,W,50,29,25.9
+wake-forest,Nov 28 2026,,duke,Duke,,W,31,7,48.9
+wake-forest,Dec 5 2026,N,miami-fl,Miami,7,W,34,31,72.1
+texas,Sep 5 2026,,texas-state,Texas State,,W,59,7,68.9
+texas,Sep 12 2026,,ohio-state,Ohio State,20,W,24,23,21.6
+texas,Sep 19 2026,,utsa,UTSA,,W,30,6,88.2
+texas,Sep 26 2026,@,tennessee,Tennessee,6,W,20,17,85.4
+texas,Oct 10 2026,N,oklahoma,Oklahoma,14,L,24,27,-97.6
+texas,Oct 17 2026,,florida,Florida,19,L,24,27,-112.0
+texas,Oct 24 2026,,ole-miss,Ole Miss,21,W,34,27,56.4
+texas,Oct 31 2026,,mississippi-state,Mississippi State,,W,31,3,37.6
+texas,Nov 7 2026,@,missouri,Missouri,,W,34,20,95.1
+texas,Nov 14 2026,@,lsu,LSU,,W,22,21,30.8
+texas,Nov 21 2026,,arkansas,Arkansas,,W,45,3,40.4
+texas,Nov 27 2026,@,texas-am,Texas A&M,,W,16,6,41.9
+texas,Dec 5 2026,N,georgia,Georgia,1,L,17,34,-94.4
+texas,Dec 19 2026,,boise-state,Boise State,21,,,,
+tennessee,Sep 5 2026,,furman,Furman,,W,56,9,2.2
+tennessee,Sep 12 2026,@,georgia-tech,Georgia Tech,,W,45,24,31.0
+tennessee,Sep 19 2026,,kennesaw-state,Kennesaw State,,W,42,9,30.1
+tennessee,Sep 26 2026,,texas,Texas,5,L,17,20,-85.4
+tennessee,Oct 3 2026,,auburn,Auburn,23,W,24,14,51.3
+tennessee,Oct 10 2026,@,arkansas,Arkansas,,W,24,17,37.1
+tennessee,Oct 17 2026,,alabama,Alabama,13,W,26,10,100.3
+tennessee,Oct 24 2026,@,south-carolina,South Carolina,,L,24,27,-105.6
+tennessee,Nov 7 2026,,kentucky,Kentucky,24,W,34,6,64.2
+tennessee,Nov 14 2026,@,texas-am,Texas A&M,,W,22,7,45.2
+tennessee,Nov 21 2026,,lsu,LSU,,W,27,13,72.9
+tennessee,Nov 28 2026,@,vanderbilt,Vanderbilt,,W,26,12,32.5
+tennessee,Dec 19 2026,,iowa,Iowa,11,,,,
+miami-fl,Sep 4 2026,@,stanford,Stanford,,W,45,6,70.1
+miami-fl,Sep 10 2026,,florida-am,Florida A&M,,W,77,7,1.8
+miami-fl,Sep 18 2026,@,wake-forest,Wake Forest,4,W,33,20,151.1
+miami-fl,Sep 26 2026,,central-michigan,Central Michigan,,W,52,3,28.6
+miami-fl,Oct 3 2026,@,clemson,Clemson,,W,41,13,80.8
+miami-fl,Oct 17 2026,,florida-state,Florida State,,W,43,35,15.1
+miami-fl,Oct 24 2026,,pittsburgh,Pittsburgh,,W,52,23,24.5
+miami-fl,Oct 31 2026,@,north-carolina,North Carolina,,W,38,35,30.5
+miami-fl,Nov 7 2026,@,notre-dame,Notre Dame,3,L,24,31,-81.7
+miami-fl,Nov 14 2026,,duke,Duke,,W,36,25,35.5
+miami-fl,Nov 21 2026,,virginia-tech,Virginia Tech,,W,28,20,15.3
+miami-fl,Nov 28 2026,,boston-college,Boston College,,W,45,11,20.6
+miami-fl,Dec 5 2026,N,wake-forest,Wake Forest,4,L,31,34,-72.1
+miami-fl,Dec 19 2026,,texas-tech,Texas Tech,10,,,,
+byu,Sep 5 2026,,utah-tech,Utah Tech,,W,63,7,2.9
+byu,Sep 12 2026,,arizona,Arizona,16,W,28,17,84.4
+byu,Sep 19 2026,@,colorado-state,Colorado State,,W,41,23,27.8
+byu,Oct 3 2026,@,tcu,TCU,,W,17,10,49.9
+byu,Oct 9 2026,,iowa-state,Iowa State,,W,24,10,39.6
+byu,Oct 17 2026,,notre-dame,Notre Dame,3,W,28,24,92.3
+byu,Oct 24 2026,@,ucf,UCF,,L,31,39,-183.7
+byu,Oct 31 2026,,arizona-state,Arizona State,,W,27,20,27.8
+byu,Nov 7 2026,@,utah,Utah,2,L,20,28,-53.9
+byu,Nov 14 2026,,baylor,Baylor,,W,28,7,68.8
+byu,Nov 21 2026,@,kansas,Kansas,,W,31,29,20.5
+byu,Nov 28 2026,,cincinnati,Cincinnati,,W,42,10,57.0
+byu,Dec 18 2026,,indiana,Indiana,9,,,,
+indiana,Sep 5 2026,,north-texas,North Texas,,W,52,16,67.4
+indiana,Sep 12 2026,,howard,Howard,,W,55,0,2.5
+indiana,Sep 19 2026,,western-kentucky,Western Kentucky,,W,38,0,18.1
+indiana,Sep 25 2026,,northwestern,Northwestern,,W,29,23,36.8
+indiana,Oct 3 2026,@,rutgers,Rutgers,,W,47,15,26.3
+indiana,Oct 10 2026,@,nebraska,Nebraska,,W,20,17,43.5
+indiana,Oct 17 2026,,ohio-state,Ohio State,20,L,15,19,-113.6
+indiana,Oct 24 2026,@,michigan,Michigan,,W,13,6,43.3
+indiana,Oct 31 2026,,minnesota,Minnesota,,W,23,16,19.0
+indiana,Nov 14 2026,,usc,USC,12,W,27,13,90.7
+indiana,Nov 21 2026,@,washington,Washington,22,L,24,27,-87.8
+indiana,Nov 28 2026,,purdue,Purdue,,W,41,14,24.2
+indiana,Dec 5 2026,N,ucla,UCLA,15,W,31,21,88.9
+indiana,Dec 18 2026,@,byu,BYU,8,,,,
+texas-tech,Sep 5 2026,,abilene-christian,Abilene Christian,,W,33,10,1.9
+texas-tech,Sep 12 2026,@,oregon-state,Oregon State,,W,35,24,61.5
+texas-tech,Sep 18 2026,,houston,Houston,18,W,28,26,32.4
+texas-tech,Sep 26 2026,,sam-houston,Sam Houston,,W,49,14,5.8
+texas-tech,Oct 3 2026,@,colorado,Colorado,,W,29,7,54.4
+texas-tech,Oct 17 2026,,arizona-state,Arizona State,,W,53,25,37.7
+texas-tech,Oct 24 2026,@,cincinnati,Cincinnati,,L,24,37,-213.7
+texas-tech,Oct 31 2026,,arizona,Arizona,16,W,34,26,64.8
+texas-tech,Nov 7 2026,,west-virginia,West Virginia,,W,53,48,16.1
+texas-tech,Nov 14 2026,@,oklahoma-state,Oklahoma State,,W,52,27,119.0
+texas-tech,Nov 21 2026,@,baylor,Baylor,,W,20,10,75.7
+texas-tech,Nov 26 2026,,tcu,TCU,,W,48,27,35.9
+texas-tech,Dec 4 2026,N,utah,Utah,2,L,33,34,-24.9
+texas-tech,Dec 19 2026,@,miami-fl,Miami,7,,,,
+iowa,Sep 5 2026,,northern-illinois,Northern Illinois,,W,40,0,6.6
+iowa,Sep 12 2026,,iowa-state,Iowa State,,W,16,13,20.9
+iowa,Sep 19 2026,,northern-iowa,Northern Iowa,,W,55,0,3.0
+iowa,Sep 26 2026,@,michigan,Michigan,,W,20,19,16.8
+iowa,Oct 3 2026,,ohio-state,Ohio State,20,L,14,31,-188.5
+iowa,Oct 9 2026,@,washington,Washington,22,W,41,24,122.6
+iowa,Oct 24 2026,@,minnesota,Minnesota,,L,10,13,-121.9
+iowa,Oct 31 2026,,wisconsin,Wisconsin,25,W,30,0,97.6
+iowa,Nov 7 2026,@,northwestern,Northwestern,,W,24,10,97.2
+iowa,Nov 14 2026,,purdue,Purdue,,W,28,7,26.8
+iowa,Nov 21 2026,@,illinois,Illinois,,W,34,17,75.8
+iowa,Nov 27 2026,,nebraska,Nebraska,,W,31,7,70.6
+iowa,Dec 19 2026,@,tennessee,Tennessee,6,,,,
+usc,Aug 29 2026,,san-josé-state,San José State,,W,42,26,22.0
+usc,Sep 4 2026,,fresno-state,Fresno State,,W,39,0,54.7
+usc,Sep 12 2026,,louisiana,Louisiana,,W,49,30,70.1
+usc,Sep 19 2026,@,rutgers,Rutgers,,W,42,35,20.8
+usc,Sep 26 2026,,oregon,Oregon,17,L,27,41,-170.9
+usc,Oct 3 2026,,washington,Washington,22,W,25,21,47.4
+usc,Oct 10 2026,@,penn-state,Penn State,,W,31,23,84.8
+usc,Oct 24 2026,@,wisconsin,Wisconsin,25,L,7,24,-151.7
+usc,Oct 31 2026,,ohio-state,Ohio State,20,W,30,18,99.9
+usc,Nov 14 2026,@,indiana,Indiana,9,L,13,27,-90.7
+usc,Nov 21 2026,,maryland,Maryland,,W,35,21,27.1
+usc,Nov 28 2026,@,ucla,UCLA,15,W,45,10,194.1
+usc,Dec 31 2026,N,ole-miss,Ole Miss,21,,,,
+alabama,Sep 5 2026,,east-carolina,East Carolina,,W,48,10,37.4
+alabama,Sep 12 2026,@,kentucky,Kentucky,24,W,45,17,125.0
+alabama,Sep 19 2026,,florida-state,Florida State,,W,50,36,29.6
+alabama,Sep 26 2026,,south-carolina,South Carolina,,W,49,18,67.2
+alabama,Oct 3 2026,@,mississippi-state,Mississippi State,,W,56,23,78.5
+alabama,Oct 10 2026,,georgia,Georgia,1,L,17,20,-51.2
+alabama,Oct 17 2026,@,tennessee,Tennessee,6,L,10,26,-100.3
+alabama,Oct 24 2026,,texas-am,Texas A&M,,W,31,20,27.8
+alabama,Nov 7 2026,@,lsu,LSU,,W,31,13,142.9
+alabama,Nov 14 2026,@,vanderbilt,Vanderbilt,,W,21,6,40.7
+alabama,Nov 21 2026,,chattanooga,Chattanooga,,W,47,0,2.7
+alabama,Nov 28 2026,,auburn,Auburn,23,L,23,30,-163.0
+alabama,Dec 18 2026,N,cincinnati,Cincinnati,,,,,
+oklahoma,Sep 4 2026,,utep,UTEP,,W,51,0,12.7
+oklahoma,Sep 12 2026,@,michigan,Michigan,,L,10,17,-137.6
+oklahoma,Sep 19 2026,,new-mexico,New Mexico,25,W,14,6,109.7
+oklahoma,Sep 26 2026,@,georgia,Georgia,1,L,13,41,-47.8
+oklahoma,Oct 10 2026,N,texas,Texas,5,W,27,24,97.6
+oklahoma,Oct 17 2026,,kentucky,Kentucky,24,L,13,21,-146.0
+oklahoma,Oct 24 2026,@,mississippi-state,Mississippi State,,W,23,15,74.8
+oklahoma,Oct 31 2026,,south-carolina,South Carolina,,L,25,42,-209.1
+oklahoma,Nov 7 2026,@,florida,Florida,19,W,23,7,164.4
+oklahoma,Nov 15 2026,,ole-miss,Ole Miss,21,W,24,17,92.0
+oklahoma,Nov 21 2026,,texas-am,Texas A&M,,W,28,7,56.7
+oklahoma,Nov 28 2026,@,missouri,Missouri,,W,34,31,75.1
+oklahoma,Jan 2 2027,N,wisconsin,Wisconsin,25,,,,
+ucla,Sep 5 2026,@,california,California,,W,45,24,52.8
+ucla,Sep 12 2026,,san-diego-state,San Diego State,,W,28,10,36.1
+ucla,Sep 19 2026,,purdue,Purdue,,W,52,38,31.0
+ucla,Sep 26 2026,@,maryland,Maryland,,W,54,3,81.9
+ucla,Oct 10 2026,@,oregon,Oregon,17,W,17,15,66.7
+ucla,Oct 17 2026,,wisconsin,Wisconsin,25,W,17,7,84.4
+ucla,Oct 24 2026,,michigan-state,Michigan State,,W,28,10,44.9
+ucla,Oct 31 2026,,nevada,Nevada,,W,27,0,32.1
+ucla,Nov 7 2026,@,minnesota,Minnesota,,W,34,20,66.2
+ucla,Nov 13 2026,,illinois,Illinois,,W,22,14,43.4
+ucla,Nov 21 2026,@,michigan,Michigan,,L,16,18,-79.2
+ucla,Nov 28 2026,,usc,USC,12,L,10,45,-194.1
+ucla,Dec 5 2026,N,indiana,Indiana,9,L,21,31,-88.9
+ucla,Dec 31 2026,N,smu,SMU,,,,,
+arizona,Sep 5 2026,,northern-arizona,Northern Arizona,,W,35,7,3.2
+arizona,Sep 12 2026,@,byu,BYU,8,L,17,28,-84.4
+arizona,Sep 19 2026,,northern-illinois,Northern Illinois,,W,42,17,7.4
+arizona,Sep 26 2026,@,washington-state,Washington State,,W,34,24,31.5
+arizona,Oct 3 2026,,cincinnati,Cincinnati,,W,34,7,69.1
+arizona,Oct 10 2026,@,west-virginia,West Virginia,,W,52,31,74.5
+arizona,Oct 24 2026,,iowa-state,Iowa State,,W,39,3,67.5
+arizona,Oct 31 2026,@,texas-tech,Texas Tech,10,L,26,34,-64.8
+arizona,Nov 6 2026,,tcu,TCU,,W,29,28,12.3
+arizona,Nov 14 2026,,utah,Utah,2,L,39,40,-22.4
+arizona,Nov 21 2026,@,kansas-state,Kansas State,,W,35,28,38.4
+arizona,Nov 28 2026,,arizona-state,Arizona State,,W,42,21,53.1
+arizona,Dec 28 2026,N,duke,Duke,,,,,
+oregon,Sep 5 2026,,boise-state,Boise State,21,W,34,27,95.3
+oregon,Sep 12 2026,@,oklahoma-state,Oklahoma State,,L,31,39,-111.5
+oregon,Sep 18 2026,,portland-state,Portland State,,W,84,0,4.3
+oregon,Sep 26 2026,@,usc,USC,12,W,41,27,170.9
+oregon,Oct 10 2026,,ucla,UCLA,15,L,15,17,-66.7
+oregon,Oct 17 2026,,nebraska,Nebraska,,W,17,14,37.0
+oregon,Oct 24 2026,@,illinois,Illinois,,L,10,21,-175.3
+oregon,Oct 31 2026,,northwestern,Northwestern,,W,34,26,58.9
+oregon,Nov 7 2026,@,ohio-state,Ohio State,20,W,41,28,160.1
+oregon,Nov 14 2026,,michigan,Michigan,,W,31,7,55.9
+oregon,Nov 20 2026,@,michigan-state,Michigan State,,W,45,7,92.1
+oregon,Nov 28 2026,,washington,Washington,22,L,27,33,-135.4
+oregon,Dec 29 2026,N,houston,Houston,18,,,,
+houston,Sep 5 2026,,oregon-state,Oregon State,,W,33,20,57.1
+houston,Sep 12 2026,,southern,Southern,,W,77,6,4.1
+houston,Sep 18 2026,@,texas-tech,Texas Tech,10,L,26,28,-32.4
+houston,Sep 26 2026,@,georgia-southern,Georgia Southern,,W,42,28,132.6
+houston,Oct 3 2026,,ucf,UCF,,W,27,17,38.8
+houston,Oct 10 2026,@,kansas-state,Kansas State,,W,35,16,55.3
+houston,Oct 17 2026,,oklahoma-state,Oklahoma State,,W,35,32,45.0
+houston,Oct 24 2026,@,utah,Utah,2,L,13,21,-42.7
+houston,Nov 7 2026,,cincinnati,Cincinnati,,W,31,24,43.1
+houston,Nov 13 2026,@,colorado,Colorado,,L,32,42,-187.8
+houston,Nov 21 2026,@,west-virginia,West Virginia,,W,34,31,33.4
+houston,Nov 28 2026,,baylor,Baylor,,W,30,27,38.6
+houston,Dec 29 2026,N,oregon,Oregon,17,,,,
+florida,Sep 5 2026,,florida-atlantic,Florida Atlantic,,W,66,21,121.2
+florida,Sep 12 2026,,campbell,Campbell,,W,52,3,5.1
+florida,Sep 19 2026,@,auburn,Auburn,23,W,44,39,103.2
+florida,Sep 26 2026,,ole-miss,Ole Miss,21,W,52,28,146.3
+florida,Oct 3 2026,@,missouri,Missouri,,L,17,45,-150.5
+florida,Oct 10 2026,,south-carolina,South Carolina,,L,19,38,-212.9
+florida,Oct 17 2026,@,texas,Texas,5,W,27,24,112.0
+florida,Oct 31 2026,N,georgia,Georgia,1,L,8,27,-54.2
+florida,Nov 7 2026,,oklahoma,Oklahoma,14,L,7,23,-164.4
+florida,Nov 14 2026,@,kentucky,Kentucky,24,W,21,14,111.4
+florida,Nov 21 2026,,vanderbilt,Vanderbilt,,W,34,27,29.4
+florida,Nov 27 2026,@,florida-state,Florida State,,W,26,10,88.1
+florida,Dec 31 2026,N,nebraska,Nebraska,,,,,
+ohio-state,Sep 5 2026,,ball-state,Ball State,,W,56,3,19.5
+ohio-state,Sep 12 2026,@,texas,Texas,5,L,23,24,-21.6
+ohio-state,Sep 19 2026,,kent-state,Kent State,,W,59,3,17.6
+ohio-state,Sep 26 2026,,illinois,Illinois,,W,42,19,58.0
+ohio-state,Oct 3 2026,@,iowa,Iowa,11,W,31,14,188.5
+ohio-state,Oct 10 2026,,maryland,Maryland,,W,45,16,36.8
+ohio-state,Oct 17 2026,@,indiana,Indiana,9,W,19,15,113.6
+ohio-state,Oct 31 2026,@,usc,USC,12,L,18,30,-99.9
+ohio-state,Nov 7 2026,,oregon,Oregon,17,L,28,41,-160.1
+ohio-state,Nov 14 2026,,northwestern,Northwestern,,W,28,19,59.6
+ohio-state,Nov 21 2026,@,nebraska,Nebraska,,L,28,31,-82.6
+ohio-state,Nov 28 2026,,michigan,Michigan,,W,45,0,64.0
+ole-miss,Sep 6 2026,N,louisville,Louisville,,W,41,38,66.7
+ole-miss,Sep 12 2026,,charlotte,Charlotte,,W,41,9,15.0
+ole-miss,Sep 19 2026,,lsu,LSU,,W,32,24,94.3
+ole-miss,Sep 26 2026,@,florida,Florida,19,L,28,52,-146.3
+ole-miss,Oct 10 2026,@,vanderbilt,Vanderbilt,,W,52,17,76.9
+ole-miss,Oct 17 2026,,missouri,Missouri,,W,31,3,113.6
+ole-miss,Oct 24 2026,@,texas,Texas,5,L,27,34,-56.4
+ole-miss,Oct 31 2026,,auburn,Auburn,23,W,45,15,121.9
+ole-miss,Nov 7 2026,,georgia,Georgia,1,L,7,42,-96.1
+ole-miss,Nov 15 2026,@,oklahoma,Oklahoma,14,L,17,24,-92.0
+ole-miss,Nov 21 2026,,wofford,Wofford,,W,59,17,4.2
+ole-miss,Nov 27 2026,,mississippi-state,Mississippi State,,W,41,17,60.5
+ole-miss,Dec 31 2026,N,usc,USC,12,,,,
+washington,Sep 6 2026,,washington-state,Washington State,,W,24,10,27.1
+washington,Sep 12 2026,,utah-state,Utah State,,W,16,14,15.6
+washington,Sep 19 2026,,eastern-washington,Eastern Washington,,W,48,16,4.8
+washington,Sep 26 2026,,minnesota,Minnesota,,L,24,27,-123.6
+washington,Oct 3 2026,@,usc,USC,12,L,21,25,-47.4
+washington,Oct 9 2026,,iowa,Iowa,11,L,24,41,-122.6
+washington,Oct 16 2026,@,purdue,Purdue,,W,38,26,66.0
+washington,Oct 31 2026,@,nebraska,Nebraska,,W,17,10,107.8
+washington,Nov 7 2026,,penn-state,Penn State,,L,25,28,-92.9
+washington,Nov 14 2026,@,michigan-state,Michigan State,,W,21,14,68.1
+washington,Nov 21 2026,,indiana,Indiana,9,W,27,24,87.8
+washington,Nov 28 2026,@,oregon,Oregon,17,W,33,27,135.4
+washington,Dec 22 2026,N,arizona-state,Arizona State,,,,,
+auburn,Sep 5 2026,N,baylor,Baylor,,W,17,16,30.8
+auburn,Sep 12 2026,,southern-miss,Southern Miss,,W,43,8,35.3
+auburn,Sep 19 2026,,florida,Florida,19,L,39,44,-103.2
+auburn,Sep 26 2026,,vanderbilt,Vanderbilt,,W,21,15,29.0
+auburn,Oct 3 2026,@,tennessee,Tennessee,6,L,14,24,-51.3
+auburn,Oct 17 2026,@,georgia,Georgia,1,W,27,24,137.3
+auburn,Oct 24 2026,,lsu,LSU,,L,17,38,-157.7
+auburn,Oct 31 2026,@,ole-miss,Ole Miss,21,L,15,45,-121.9
+auburn,Nov 7 2026,,arkansas,Arkansas,,W,26,23,30.2
+auburn,Nov 14 2026,@,mississippi-state,Mississippi State,,W,41,9,128.0
+auburn,Nov 21 2026,,samford,Samford,,W,59,17,5.2
+auburn,Nov 28 2026,@,alabama,Alabama,13,W,30,23,163.0
+auburn,Dec 30 2026,N,louisville,Louisville,,,,,
+kentucky,Sep 5 2026,,youngstown-state,Youngstown State,,W,45,13,5.6
+kentucky,Sep 12 2026,,alabama,Alabama,13,L,17,45,-125.0
+kentucky,Sep 19 2026,@,texas-am,Texas A&M,,W,31,21,87.4
+kentucky,Sep 26 2026,,south-alabama,South Alabama,,W,45,21,79.0
+kentucky,Oct 3 2026,@,south-carolina,South Carolina,,W,35,34,37.0
+kentucky,Oct 10 2026,,lsu,LSU,,W,35,34,36.7
+kentucky,Oct 17 2026,@,oklahoma,Oklahoma,14,W,21,13,146.0
+kentucky,Oct 24 2026,,vanderbilt,Vanderbilt,,W,34,17,48.6
+kentucky,Nov 7 2026,@,tennessee,Tennessee,6,L,6,34,-64.2
+kentucky,Nov 14 2026,,florida,Florida,19,L,14,21,-111.4
+kentucky,Nov 21 2026,@,missouri,Missouri,,L,14,28,-106.7
+kentucky,Nov 28 2026,,louisville,Louisville,,W,24,21,68.1
+kentucky,Dec 30 2026,N,penn-state,Penn State,,,,,
+wisconsin,Sep 6 2026,N,notre-dame,Notre Dame,3,L,13,41,-76.2
+wisconsin,Sep 12 2026,,western-illinois,Western Illinois,,W,36,9,4.3
+wisconsin,Sep 19 2026,,eastern-michigan,Eastern Michigan,,W,54,10,42.0
+wisconsin,Sep 26 2026,@,penn-state,Penn State,,W,24,20,80.0
+wisconsin,Oct 3 2026,,michigan-state,Michigan State,,W,31,3,62.8
+wisconsin,Oct 17 2026,@,ucla,UCLA,15,L,7,17,-84.4
+wisconsin,Oct 24 2026,,usc,USC,12,W,24,7,151.7
+wisconsin,Oct 31 2026,@,iowa,Iowa,11,L,0,30,-97.6
+wisconsin,Nov 7 2026,,rutgers,Rutgers,,W,31,10,24.8
+wisconsin,Nov 14 2026,@,maryland,Maryland,,L,21,24,-109.9
+wisconsin,Nov 21 2026,@,purdue,Purdue,,W,42,10,85.2
+wisconsin,Nov 27 2026,,minnesota,Minnesota,,W,28,5,55.2
+wisconsin,Jan 2 2027,N,oklahoma,Oklahoma,14,,,,
+boise-state,Sep 5 2026,@,oregon,Oregon,17,L,27,34,-95.3
+boise-state,Sep 12 2026,,memphis,Memphis,,W,38,20,64.8
+boise-state,Sep 19 2026,,south-dakota,South Dakota,,W,38,24,2.2
+boise-state,Sep 26 2026,@,western-michigan,Western Michigan,,W,32,7,107.5
+boise-state,Oct 3 2026,,utah-state,Utah State,,W,37,18,26.2
+boise-state,Oct 10 2026,@,fresno-state,Fresno State,,W,38,31,51.1
+boise-state,Oct 24 2026,@,washington-state,Washington State,,W,31,10,34.6
+boise-state,Oct 31 2026,,texas-state,Texas State,,W,46,45,15.2
+boise-state,Nov 7 2026,@,colorado-state,Colorado State,,W,64,38,34.4
+boise-state,Nov 14 2026,,oregon-state,Oregon State,,W,46,41,33.4
+boise-state,Nov 21 2026,,san-diego-state,San Diego State,,L,20,22,-115.7
+boise-state,Nov 28 2026,@,colorado-state,Colorado State,,W,49,28,32.3
+boise-state,Dec 4 2026,,san-diego-state,San Diego State,,W,28,17,24.8
+boise-state,Dec 19 2026,@,texas,Texas,5,,,,
+new-mexico,Sep 5 2026,,central-michigan,Central Michigan,,W,38,7,49.5
+new-mexico,Sep 12 2026,,mercyhurst,Mercyhurst,,W,70,7,3.7
+new-mexico,Sep 19 2026,@,oklahoma,Oklahoma,14,L,6,14,-109.7
+new-mexico,Sep 26 2026,@,new-mexico-state,New Mexico State,,W,42,18,28.7
+new-mexico,Oct 3 2026,,utep,UTEP,,W,61,7,9.3
+new-mexico,Oct 17 2026,@,hawaii,Hawai'i,,W,21,10,29.3
+new-mexico,Oct 24 2026,,north-dakota-state,North Dakota State,,W,21,16,63.6
+new-mexico,Oct 31 2026,@,san-josé-state,San José State,,W,21,16,26.8
+new-mexico,Nov 6 2026,@,nevada,Nevada,,W,31,3,52.5
+new-mexico,Nov 14 2026,,unlv,UNLV,,L,17,21,-136.0
+new-mexico,Nov 20 2026,@,wyoming,Wyoming,,W,24,17,51.0
+new-mexico,Nov 27 2026,,air-force,Air Force,,W,42,19,79.0
+new-mexico,Dec 4 2026,,north-dakota-state,North Dakota State,,W,30,27,49.2
+new-mexico,Dec 23 2026,N,liberty,Liberty,,,,,
+liberty,Sep 5 2026,@,james-madison,James Madison,,L,13,20,-106.7
+liberty,Sep 12 2026,,gardner-webb,Gardner-Webb,,W,24,23,0.7
+liberty,Sep 19 2026,,ball-state,Ball State,,W,51,15,19.3
+liberty,Sep 24 2026,@,coastal-carolina,Coastal Carolina,,W,34,17,46.7
+liberty,Oct 2 2026,@,delaware,Delaware,,W,30,14,68.4
+liberty,Oct 8 2026,,sam-houston,Sam Houston,,W,35,3,9.6
+liberty,Oct 22 2026,@,kennesaw-state,Kennesaw State,,W,34,6,83.7
+liberty,Oct 31 2026,,florida-international,Florida International,,W,49,10,42.8
+liberty,Nov 7 2026,@,new-mexico-state,New Mexico State,,W,30,14,27.9
+liberty,Nov 14 2026,,middle-tennessee,Middle Tennessee,,W,28,23,23.5
+liberty,Nov 21 2026,,western-kentucky,Western Kentucky,,W,45,14,27.1
+liberty,Nov 28 2026,@,missouri-state,Missouri State,,W,52,29,37.7
+liberty,Dec 4 2026,,jacksonville-state,Jacksonville State,,L,17,20,-102.3
+liberty,Dec 23 2026,N,new-mexico,New Mexico,25,,,,
+lsu,Sep 5 2026,,clemson,Clemson,,W,51,10,106.0
+lsu,Sep 12 2026,,louisiana-tech,Louisiana Tech,,W,45,14,88.6
+lsu,Sep 19 2026,@,ole-miss,Ole Miss,21,L,24,32,-94.3
+lsu,Sep 26 2026,,texas-am,Texas A&M,,W,35,6,53.2
+lsu,Oct 3 2026,,mcneese,McNeese,,W,63,14,4.1
+lsu,Oct 10 2026,@,kentucky,Kentucky,24,L,34,35,-36.7
+lsu,Oct 17 2026,,mississippi-state,Mississippi State,,W,31,0,61.5
+lsu,Oct 24 2026,@,auburn,Auburn,23,W,38,17,157.7
+lsu,Nov 7 2026,,alabama,Alabama,13,L,13,31,-142.9
+lsu,Nov 14 2026,,texas,Texas,5,L,21,22,-30.8
+lsu,Nov 21 2026,@,tennessee,Tennessee,6,L,13,27,-72.9
+lsu,Nov 28 2026,@,arkansas,Arkansas,,W,25,10,80.1
+lsu,Jan 2 2027,N,iowa-state,Iowa State,,,,,
+utsa,Sep 5 2026,,ut-rio-grande-valley,UT Rio Grande Valley,,W,45,16,3.7
+utsa,Sep 12 2026,@,texas-state,Texas State,,W,31,26,77.8
+utsa,Sep 19 2026,@,texas,Texas,5,L,6,30,-88.2
+utsa,Sep 26 2026,,colorado-state,Colorado State,,W,59,45,20.4
+utsa,Oct 3 2026,@,rice,Rice,,W,16,14,11.6
+utsa,Oct 8 2026,,south-florida,South Florida,,W,31,24,40.5
+utsa,Oct 17 2026,,navy,Navy,,W,38,34,27.0
+utsa,Oct 24 2026,@,tulane,Tulane,,W,42,19,80.9
+utsa,Nov 5 2026,@,florida-atlantic,Florida Atlantic,,L,29,60,-196.4
+utsa,Nov 14 2026,,north-texas,North Texas,,W,35,16,87.4
+utsa,Nov 21 2026,@,uab,UAB,,W,19,17,28.5
+utsa,Nov 27 2026,,tulsa,Tulsa,,W,28,22,50.6
+utsa,Dec 5 2026,,north-texas,North Texas,,W,39,38,20.2
+utsa,Dec 23 2026,N,air-force,Air Force,,,,,
+north-dakota-state,Aug 29 2026,,jacksonville-state,Jacksonville State,,W,33,7,103.9
+north-dakota-state,Sep 5 2026,,fordham,Fordham,,W,38,0,4.1
+north-dakota-state,Sep 12 2026,@,air-force,Air Force,,W,38,32,88.7
+north-dakota-state,Sep 19 2026,@,sacramento-state,Sacramento State,,W,31,10,21.8
+north-dakota-state,Oct 3 2026,,wyoming,Wyoming,,W,28,0,58.0
+north-dakota-state,Oct 10 2026,@,unlv,UNLV,,L,7,13,-116.6
+north-dakota-state,Oct 17 2026,,nevada,Nevada,,W,31,17,28.8
+north-dakota-state,Oct 24 2026,@,new-mexico,New Mexico,25,L,16,21,-63.6
+north-dakota-state,Oct 31 2026,,utep,UTEP,,W,31,7,9.3
+north-dakota-state,Nov 14 2026,@,hawaii,Hawai'i,,W,21,13,31.6
+north-dakota-state,Nov 21 2026,,northern-illinois,Northern Illinois,,W,31,25,5.2
+north-dakota-state,Nov 27 2026,@,san-josé-state,San José State,,W,38,31,37.7
+north-dakota-state,Dec 4 2026,@,new-mexico,New Mexico,25,L,27,30,-49.2
+north-dakota-state,Jan 2 2027,N,ohio,Ohio,,,,,
